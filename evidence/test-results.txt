@@ -1,0 +1,6 @@
+PASS: Lab 11 - exact associative array, JSON response and console output
+PASS: Lab 11 - JSON/XML database requests and empty results without reloading
+PASS: Lab 11 - Ajax POST creates an order, status persists and delete removes the DOM card
+PASS: Lab 11 - invalid input, missing CSRF, unknown records and method errors
+PASS: Lab 11 - request failure displays an error message
+PASS: Both applications - mobile layout and no uncaught JavaScript errors
